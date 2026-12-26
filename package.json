@@ -1,0 +1,23 @@
+{
+  "name": "webhook-payload-kit",
+  "version": "1.0.0",
+  "description": "Create, sign, and verify webhook payloads with HMAC SHA-256.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "api",
+    "security",
+    "nodejs"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
